@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Worker Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 20px auto;
+            display: block;
+        }
+        section {
+            padding: 20px;
+        }
+        section h2 {
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .skills, .experience {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .skill, .job {
+            background-color: #e9ecef;
+            margin: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            flex: 1 1 200px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #007bff;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="profile-photo.jpg" alt="Profile Photo" class="profile-img">
+            <h1>Mukesh Coder</h1>
+            <p> "Professional Painting & Wall Artist| Passionate about Innovation</p>
+        </header>
+        
+        <section id="about">
+            <h2>About Me</h2>
+            <p> Main ek professional wall artist aur painting expert hoon. Mujhe rangon se khelna aur deewaron ko naya roop dena pasand hai. Har kaam ko main poori mehnat aur perfection ke saath karta hoon taaki customer ko best result mile.</p>
+        </section>
+        
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill">Texture Painting</div>
+                <div class="skill">Wall Decor</div>
+                <div class="skill">Color Mixing".</div>
+                <div class="skill">Outdoor Colour</div>
+                <div class="skill">Indoors Colour</div>
+            </div>
+        </section>
+        
+        <section id="experience">
+            <h2>Experience</h2>
+            <div class="experience">
+                <div class="job">
+                    <h3>Senior Developer at TechCorp</h3>
+                    <p>2019 - Present</p>
+                    <p>Led a team of 5 developers in building e-commerce platforms.</p>
+                </div>
+                <div class="job">
+                    <h3>Junior Developer at StartupXYZ</h3>
+                    <p>2017 - 2019</p>
+                    <p>Developed mobile apps and maintained backend services.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: john.doe@example.com</p>
+            <p>Phone: (123) 456-7890</p>
+            <p>LinkedIn: linkedin.com/in/johndoe</p>
+        </section>
+        
+        <footer>
+            <p>&copy; 2023 John Doe. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
